@@ -65,11 +65,11 @@ export default function Home() {
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
                     <div className="text-center">
                         {/* Titre principal avec accent coloré */}
-                        <h1 className="text-4xl md:text-6xl font-bold mb-6">{"\n                            Открывайте для себя\n                            "}<span className="block text-indigo-200">{"мероприятия сообщества"}</span>
+                        <h1 className="text-4xl md:text-6xl font-bold mb-6">{"Открывайте для себя"}<span className="block text-indigo-200">{"мероприятия сообщества"}</span>
                         </h1>
 
                         {/* Sous-titre descriptif */}
-                        <p className="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">{"\n                            Присоединяйтесь к нашему сообществу и никогда не пропустите ни одного события.\n                            Мастер-классы, концерты, конференции и многое другое.\n                        "}</p>
+                        <p className="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">{"Присоединяйтесь к нашему сообществу и никогда не пропустите ни одного события.\n Мастер-классы, концерты, конференции и многое другое."}</p>
 
                         {/* Boutons CTA - Responsive : colonne sur mobile, ligne sur desktop */}
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -78,7 +78,7 @@ export default function Home() {
                                 <Link href="/events" className="inline-flex items-center gap-2">
                                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                                    </svg>{"\n                                    Просмотр событий\n                                "}</Link>
+                                    </svg>{"Просмотр событий"}</Link>
                             </Button>
 
                             {/* CTA secondaire - Créer un événement */}
@@ -86,7 +86,7 @@ export default function Home() {
                                 <Link href="/events/new" className="inline-flex items-center gap-2">
                                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
-                                    </svg>{"\n                                    Создать мероприятие\n                                "}</Link>
+                                    </svg>{"Создать мероприятие"}</Link>
                             </Button>
                         </div>
                     </div>
@@ -151,7 +151,7 @@ export default function Home() {
                         <Link
                             href="/events"
                             className="mt-4 sm:mt-0 inline-flex items-center gap-2 text-indigo-600 font-medium hover:text-indigo-700"
-                        >{"\n                            Посмотреть все события\n                            "}{/* Icône flèche */}
+                        >{"Посмотреть все события"}{/* Icône flèche */}
                             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                             </svg>
@@ -198,14 +198,14 @@ export default function Home() {
             {/* Appel à l'action final pour inciter à créer un événement */}
             <section className="bg-indigo-600 py-16">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-3xl font-bold text-white mb-4">{"\n                        Готовы организовать ваше мероприятие?\n                    "}</h2>
-                    <p className="text-indigo-100 mb-8 max-w-2xl mx-auto">{"\n                        Создайте свое мероприятие всего за несколько кликов и поделитесь им с сообществом.\n                    "}</p>
+                    <h2 className="text-3xl font-bold text-white mb-4">{"Готовы организовать ваше мероприятие?"}</h2>
+                    <p className="text-indigo-100 mb-8 max-w-2xl mx-auto">{"Создайте свое мероприятие всего за несколько кликов и поделитесь им с сообществом."}</p>
                     {/* Bouton CTA */}
                     <Button asChild size="lg" variant="secondary" className="bg-white text-indigo-600 hover:bg-indigo-50">
                         <Link href="/events/new" className="inline-flex items-center gap-2">
                             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
-                            </svg>{"\n                            Создать мероприятие\n                        "}</Link>
+                            </svg>{"Создать мероприятие"}</Link>
                     </Button>
                 </div>
             </section>

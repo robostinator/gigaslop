@@ -52,6 +52,8 @@ const PUBLIC_PATHS = [
     '/api/logout',    // Logout must be accessible to clear the cookie
     '/api/events',    // Reading events is public
     '/api/categories',// Reading categories is public
+    '/api/inscriptions', // Reading registrations is public (event detail pages show participants)
+    '/api/inscriptions/', // ...including individual registration lookups
     '/api/contact',   // Contact form is public
     '/api/users',     // User registration is public (POST without auth)
     '/_next',         // Next.js internal assets

@@ -137,7 +137,7 @@ export default function EventPage({ params }) {
                     <Link href="/" className="flex items-center gap-2">
                         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-                        </svg>{"\n                        Назад\n                    "}</Link>
+                        </svg>{"Назад"}</Link>
                 </Button>
 
                 {/* Category badge */}
@@ -240,17 +240,17 @@ export default function EventPage({ params }) {
                                         <span className="font-semibold text-red-700">{"Мест нет"}</span>
                                     </p>
                                 ) : (
-                                    <p className="text-center text-sm text-gray-500 mb-4">Свободных мест: <span className="font-semibold text-indigo-600">{event.maxParticipants - inscriptions.length * 2}</span>
+                                    <p className="text-center text-sm text-gray-500 mb-4">Свободных мест: <span className="font-semibold text-indigo-600">{spotsLeft}</span>
                                     </p>
                                 )}
 
                                 {!isPastEvent && (
                                     user ? (
                                         isInscrit ? (
-                                            <Button onClick={handleUnregisterClick} className="w-full">{"\n                                                Отписаться от мероприятия\n                                            "}</Button>
+                                            <Button onClick={handleUnregisterClick} className="w-full">{"Отписаться от мероприятия"}</Button>
                                         ) : (
                                             !isFull && (
-                                                <Button onClick={handleRegisterClick} className="w-full relative z-10 -mt-7 sm:mt-0">{"\n                                                    Зарегистрироваться\n                                                "}</Button>
+                                                <Button onClick={handleRegisterClick} className="w-full relative z-10 sm:mt-0">{"Зарегистрироваться"}</Button>
                                             )
                                         )
                                     ) : (

@@ -37,7 +37,7 @@ export default function UserPage({ params }) {
                     </svg>
                     <h2 className="text-xl font-bold text-red-700 mb-2">{"Ошибка"}</h2>
                     <p className="text-red-600">{error.message}</p>
-                    <Link href="/" className="mt-4 inline-block text-indigo-600 hover:text-indigo-700 font-medium">{"\n                        Вернуться домой\n                    "}</Link>
+                    <Link href="/" className="mt-4 inline-block text-indigo-600 hover:text-indigo-700 font-medium">{"Вернуться домой"}</Link>
                 </div>
             </div>
         );
@@ -60,7 +60,7 @@ export default function UserPage({ params }) {
                 >
                     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-                    </svg>{"\n                    Назад\n                "}</Link>
+                    </svg>{"Назад"}</Link>
 
                 {/* Title overlay */}
                 <div className="absolute bottom-0 left-0 right-0 p-8">

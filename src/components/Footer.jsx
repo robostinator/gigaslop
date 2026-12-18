@@ -23,8 +23,8 @@ export default function Footer() {
 
                     {/* Liens */}
                     <div className="flex gap-4 text-sm text-gray-400">
-                        <Link href="/mentions-legales" className="hover:text-white transition-colors">{"\n                            Юридические уведомления\n                        "}</Link>
-                        <Link href="/contact" className="hover:text-white transition-colors">{"\n                            Контакт\n                        "}</Link>
+                        <Link href="/mentions-legales" className="hover:text-white transition-colors">{"Юридические уведомления"}</Link>
+                        <Link href="/contact" className="hover:text-white transition-colors">{"Контакт"}</Link>
                     </div>
                 </div>
             </div>

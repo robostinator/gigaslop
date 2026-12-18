@@ -145,7 +145,7 @@ export default function ContactPage() {
             {/* ==================== HEADER ==================== */}
             <div className="text-center mb-12">
                 <h1 className="text-4xl font-bold text-gray-900 mb-4">{"Связаться с нами"}</h1>
-                <p className="text-xl text-gray-600 max-w-2xl mx-auto">{"\n                    Есть вопрос, предложение или нужна помощь?\n                    Наша команда здесь, чтобы ответить вам.\n                "}</p>
+                <p className="text-xl text-gray-600 max-w-2xl mx-auto">{"Есть вопрос, предложение или нужна помощь? Наша команда здесь, чтобы ответить вам."}</p>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
@@ -228,12 +228,12 @@ export default function ContactPage() {
                                             <svg className="animate-spin h-5 w-5 mr-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                                                 <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                                                 <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-                                            </svg>{"\n                                            Отправка в процессе...\n                                        "}</>
+                                            </svg>{"Отправка в процессе..."}</>
                                     ) : (
                                         <>
                                             <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-                                            </svg>{"\n                                            Отправить сообщение\n                                        "}</>
+                                            </svg>{"Отправить сообщение"}</>
                                     )}
                                 </Button>
                             </form>
@@ -259,7 +259,7 @@ export default function ContactPage() {
                                     </a>
                                 </div>
                             </div>
-                            <p className="text-gray-500 text-sm">{"\n                                Демонстрационные контактные данные\n                            "}</p>
+                            <p className="text-gray-500 text-sm">{"Демонстрационные контактные данные"}</p>
                         </CardContent>
                     </Card>
 
@@ -302,8 +302,8 @@ export default function ContactPage() {
                     {/* Lien Mentions légales */}
                     <Card className="bg-gray-50 border-0">
                         <CardContent className="p-6">
-                            <p className="text-gray-600 text-sm mb-3">{"\n                                Отправляя эту форму, вы соглашаетесь с тем, что ваши данные будут обработаны\n                                в соответствии с нашей политикой конфиденциальности.\n                            "}</p>
-                            <Link href="/mentions-legales" className="text-indigo-600 text-sm hover:underline">{"\n                                См. юридические уведомления →\n                            "}</Link>
+                            <p className="text-gray-600 text-sm mb-3">{"Отправляя эту форму, вы соглашаетесь с тем, что ваши данные будут обработаны в соответствии с нашей политикой конфиденциальности."}</p>
+                            <Link href="/mentions-legales" className="text-indigo-600 text-sm hover:underline">{"См. юридические уведомления →"}</Link>
                         </CardContent>
                     </Card>
                 </div>

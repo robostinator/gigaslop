@@ -118,7 +118,7 @@ export default function LoginPage() {
                         </div>
 
                         {/* ==================== BOUTON SUBMIT ==================== */}
-                        <Button type="submit" className="w-full">{"\n                            Войти\n                        "}</Button>
+                        <Button type="submit" className="w-full">{"Войти"}</Button>
                     </form>
                 </CardContent>
             </Card>

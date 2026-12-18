@@ -175,7 +175,7 @@ export default function EventCard({ id }) {
                 {/* mt-auto pousse le bouton vers le bas pour aligner les cartes */}
                 <div className="mt-auto">
                     <Button asChild className="w-full">
-                        <Link href={`/events/${event.id}`}>{"\n                            Посмотреть событие\n                        "}</Link>
+                        <Link href={`/events/${event.id}`}>{"Посмотреть событие"}</Link>
                     </Button>
                 </div>
             </CardContent>
