@@ -28,8 +28,7 @@ export default function Header() {
 
     const isActive = (href) => {
         if (href === "/") return pathname === "/";
-        if (href === "/events") return pathname === "/events";
-        return pathname.startsWith(href);
+        return pathname === href || pathname.startsWith(href + "/");
     };
 
     const handleLogout = () => {

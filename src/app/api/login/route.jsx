@@ -90,17 +90,13 @@ const loginSchema = z.object({
 export async function POST(request) {
     // ─────────────────────────────────────────────────────────────────────────
     // STEP 1 : Rate limiting
-    // Use the server-provided connection IP (request.ip): it cannot be
-    // spoofed by the client like the X-Forwarded-For header. X-Forwarded-For
-    // is only trusted when TRUST_PROXY is configured (real proxy in front).
-    // Fall back to '127.0.0.1' in development where no connection IP is present.
+    // The client IP must come from the connection itself (request.ip): any
+    // client-supplied header can be forged to reset the counter. In development
+    // there is no connection IP, so all local requests share one bucket.
     // ─────────────────────────────────────────────────────────────────────────
-    const forwardedIp = request.headers.get('x-forwarded-for')?.split(',')[0].trim();
     const ip = request.ip && /^\d{1,3}(\.\d{1,3}){3}$/.test(request.ip)
         ? request.ip
-        : (process.env.TRUST_PROXY && forwardedIp && /^\d{1,3}(\.\d{1,3}){3}$/.test(forwardedIp))
-            ? forwardedIp
-            : '127.0.0.1';
+        : '127.0.0.1';
     const { allowed, remaining, resetAt } = checkRateLimit(ip);
 
     if (!allowed) {
